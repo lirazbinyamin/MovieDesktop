@@ -8,7 +8,9 @@ const MovieCard = ( {movie : { title, vote_average,poster_path,release_date, ori
             <h3>{title}</h3> 
             <div className="content">
                 <div className="rating">
-                    <img src="./star.jpg" alt="Rating Star" className="star-icon" />
+                    <svg className="size-4 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
                     <p> {vote_average ? vote_average.toFixed(1) : "N/A"}</p>
                 </div>
                 <span>•</span>
